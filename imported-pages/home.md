@@ -88,7 +88,7 @@ date: "2015-12-11 19:10:21"
       <li>Fundraising Policy</li>
     </ul>
     <h3>Contact Us</h3>
-    <p>If you are interested in one of our projects, would like to write for us, or are just dropping us a line, then please get in touch at: <a href="mailto:contact@equalitytime.co.uk">contact@equalitytime.co.uk</a>.</p>
+    <p>If you are interested in one of our projects, would like to write for us, or are just dropping us a line, then please get in touch at: <a href="mailto:joe@equalitytime.co.uk">joe@equalitytime.co.uk</a>.</p>
     <p>© 2026</p>
   </section>
 </div>

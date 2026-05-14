@@ -25,6 +25,6 @@ We should mention - one of the things that we want to achieve is a greater aware
 If you know someone and think that a tablet with CoughDrop and CommuniKate would improve their life, then please let us know - we’ll gather up the entries and in a little while we’ll pick out ones that we think would benefit most.
 This is being funded by the Awesome Foundation and London Catalyst, who are both wonderful funders.  It does also mean that we’ll be looking particularly at people within London for the majority of the devices.
 
-If you are interested, let us know at <a href="mailto:admin@equalitytime.co.uk">admin@equalitytime.co.uk.</a>
+If you are interested, let us know at <a href="mailto:joe@equalitytime.co.uk">joe@equalitytime.co.uk.</a>
 
 &nbsp;

@@ -24,4 +24,4 @@ We are looking for individuals who can offer the following:
 </ul>
 &nbsp;
 
-You can find out more about the charity <a href="/about-equality-time/">here</a> and about our projects <a href="/projects/">here</a>.  If you would like to find out more, please email <a href="mailto:recruitment@equalitytime.co.uk">recruitment@equalitytime.co.uk</a>
+You can find out more about the charity <a href="/about-equality-time/">here</a> and about our projects <a href="/projects/">here</a>.  If you would like to find out more, please email <a href="mailto:joe@equalitytime.co.uk">joe@equalitytime.co.uk</a>

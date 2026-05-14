@@ -22,7 +22,7 @@ eQuality Time thought that the #iwill fund was a great a fit for the Supertitle 
 <ul>
 	<li>One of our staff  wrote the first draft of the application form as a word document, rather than using the online form itself, so that it would be easy to edit as we went along.</li>
 	<li>Every time we revised the application we added the new version to this post.</li>
-	<li>In keeping with our transparent approach, if a 'passer by' wanted to do us a favour and take a punt - all they had to do was go ahead and <a href="mailto:admin@equalitytime.co.uk">email us the result</a>s. No one did this time, but we're ever hopeful that in the future members of the general public will be part of the process.</li>
+	<li>In keeping with our transparent approach, if a 'passer by' wanted to do us a favour and take a punt - all they had to do was go ahead and <a href="mailto:joe@equalitytime.co.uk">email us the result</a>s. No one did this time, but we're ever hopeful that in the future members of the general public will be part of the process.</li>
 	<li>At the end of January we sent off the application and are currently waiting to hear back!</li>
 </ul>
 <strong>Versions</strong>
