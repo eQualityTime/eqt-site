@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if page.title and page.title != "" %}{{ page.title }} | {% endif %}eQuality Time</title>
+    <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="{{ '/' | relative_url }}" class="site-header__logo-link">
+        <img src="{{ '/wp-content/uploads/2023/07/cropped-equality-time-logo.png' | relative_url }}" alt="eQuality Time" class="site-header__logo">
+      </a>
+      <p class="site-header__tagline">Solving problems of inclusion and equality</p>
+      <nav class="site-nav" aria-label="Main">
+        <a href="{{ '/' | relative_url }}">Home</a>
+        <a href="{{ '/join-us/' | relative_url }}">Join us!</a>
+        <a href="{{ '/news/' | relative_url }}">News</a>
+      </nav>
+    </header>
+    <main class="page-shell">
+      {{ content }}
+    </main>
+  </body>
+</html>

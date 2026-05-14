@@ -1,0 +1,13 @@
+title: eQuality Time
+email: contact@equalitytime.co.uk
+description: Solving problems of inclusion and equality
+baseurl: ""
+url: "https://equalitytime.co.uk"
+theme: minima
+plugins:
+  - jekyll-feed
+exclude:
+  - equalitytime.co.uk
+  - my-jekyll-site
+  - vendor
+  - .bundle

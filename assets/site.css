@@ -1,0 +1,181 @@
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #263647;
+  font-family: "Avenir Next", Avenir, "Trebuchet MS", sans-serif;
+  line-height: 1.65;
+}
+
+a {
+  color: #1c4f7a;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.site-header {
+  padding: 2.5rem 1.5rem 1rem;
+  text-align: center;
+}
+
+.site-header__logo {
+  display: block;
+  width: min(360px, 74vw);
+  margin: 0 auto;
+}
+
+.site-header__tagline {
+  margin: 1rem 0 0;
+  color: #69798d;
+  font-size: clamp(1.1rem, 2.2vw, 1.5rem);
+}
+
+.site-nav {
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem;
+  margin-top: 1.75rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.site-nav a {
+  color: #223247;
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a:focus {
+  text-decoration: underline;
+}
+
+.page-shell {
+  width: min(980px, calc(100vw - 2rem));
+  margin: 0 auto 4rem;
+}
+
+.page-content,
+.post-content {
+  font-size: 1.15rem;
+}
+
+.page-title h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+  text-align: center;
+}
+
+.post-meta {
+  margin-top: -0.5rem;
+  text-align: center;
+  color: #69798d;
+}
+
+.home-hero {
+  margin: 2.5rem auto 2rem;
+}
+
+.home-hero img {
+  display: block;
+  width: 100%;
+}
+
+.home-intro {
+  width: min(890px, 100%);
+  margin: 0 auto;
+  color: #566476;
+  font-size: clamp(1.25rem, 2.4vw, 1.45rem);
+}
+
+.home-sections {
+  width: min(890px, 100%);
+  margin: 2.75rem auto 0;
+}
+
+.home-section {
+  margin-top: 2.75rem;
+}
+
+.home-section h2 {
+  margin: 0 0 1rem;
+  color: #223247;
+  font-size: 1.9rem;
+}
+
+.home-section p,
+.home-section li,
+.home-section figcaption {
+  color: #566476;
+}
+
+.home-section h3 {
+  margin: 1.5rem 0 0.75rem;
+  color: #223247;
+  font-size: 1.35rem;
+}
+
+.home-section figure {
+  margin: 1.25rem 0;
+}
+
+.home-section figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.home-section blockquote {
+  margin: 1.25rem 0;
+  padding-left: 1rem;
+  border-left: 3px solid #d5dce4;
+}
+
+.news-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.news-list li {
+  padding: 1.25rem 0;
+  border-top: 1px solid #d5dce4;
+}
+
+.news-list li:last-child {
+  border-bottom: 1px solid #d5dce4;
+}
+
+.news-list h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.45rem;
+}
+
+.news-list p {
+  margin: 0.35rem 0;
+}
+
+.news-list__date {
+  color: #69798d;
+  font-size: 0.98rem;
+}
+
+iframe {
+  max-width: 100%;
+}
+
+@media (max-width: 700px) {
+  .site-header {
+    padding-top: 1.5rem;
+  }
+
+  .site-nav {
+    gap: 1.2rem;
+    flex-wrap: wrap;
+    font-size: 1rem;
+  }
+
+  .page-shell {
+    width: min(100vw - 1.25rem, 980px);
+  }
+}

@@ -1,0 +1,11 @@
+.DS_Store
+
+equalitytime.co.uk/
+
+.bundle/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+_site/
+vendor/
+my-jekyll-site/

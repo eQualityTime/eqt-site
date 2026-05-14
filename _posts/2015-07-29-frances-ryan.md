@@ -1,0 +1,43 @@
+---
+layout: post
+title: "Frances Ryan"
+permalink: "/2015/07/29/frances-ryan/"
+date: "2015-07-29 10:00:39"
+categories:
+  - "disability"
+  - "interview-2"
+---
+
+<p class="iw">Kicking off our series on 'voices in disability' we have Frances Ryan!</p>
+<p class="iw"><a href="http://joereddington.com/wp-content/uploads/2015/07/Screenshot-2015-07-01-11.14.07.png"><img class="aligncenter size-medium wp-image-5259" src="http://joereddington.com/wp-content/uploads/2015/07/Screenshot-2015-07-01-11.14.07-213x300.png" alt="Screenshot 2015-07-01 11.14.07" width="213" height="300" /></a></p>
+<p class="iw">Frances Ryan writes for both for The Guardian and New Statesman as well as occasionally appearing on shows such as Sunday Politics, Radio 4's Woman's Hour, and Radio 5Live. She has a doctorate in politics, exploring inequality in education. She tweets as <a href="https://twitter.com/DrFrancesRyan">@DrFrancesRyan</a> and her website is <a href="http://differentprinciples.co.uk">differentprinciples.co.uk</a>.</p>
+<p class="iw">Interestingly the Guardian doesn't have a set Disability correspondent. I picked out Frances by the writing a computer script that downloaded every Guardian disability article since 2012 and ranking the authors - Frances was well out in front.  I'm glad she was - it's clear from the interview that she's smart, funny, and facing the right direction :)</p>
+<p class="iw"><em><span class="go">JR: </span>Given that the Guardian gives more weight to disability topics than most of the other papers, and you are writing more of the Guardian’s disability content than anyone else, that arguably makes you the UK’s most read disability journalist (possibly rivalled by the BBC’s ouch blog) - is that something you’d considered, and do you think there is a responsibility that comes with that?</em></p>
+
+<div class="yj6qo ajU">
+<div class="ajR" tabindex="0" data-tooltip="Show trimmed content">
+<div>FR: I know when I first started working, I found some people assumed that - because I was a disabled journalist - I was only going to be interested in disability. And it's important to be able to say "Actually, I'm not defined by this. There are lots of other things I can talk about." When it comes to disability, also, I think one of the interesting things about it as a subject area is that it can merge into very different territory; anything from government policy and poverty to the arts or representation. So, I think, you sometimes want different people bringing in different expertise rather than just being drowned under the blanket of 'disability.' What I do try and do - and I think both The Guardian and New Statesman are great at this - is ensure the disability perspective of a story is covered, that it isn't ignored, that it gets mainstream attention. The Guardian, for example, brought in a recurring disability column in 2012 called In Plain View which I write for the social affairs pages.</div>
+<div></div>
+<div>Someone did tweet me once saying "You're a disabled female journalist writing about disability. Try not to get run over by a bus!" Which y'know, is both helpful life advice and also says something about how you are quite rare in this position. I'm very conscious of the fact that just because sometimes it's my name in The Guardian doesn't mean there aren't huge numbers of disabled bloggers doing ground work on issues that affect their lives personally. I try to read as much as possible and I get great help from campaigners like Disabled People Against Cuts (DPAC) and the disabled readers who contact me and allow me to use their experience to show the impact of a particular Conservative policy. I don't ever want to claim to represent all disabled people - just like a male or gay writer wouldn't be asked to represent all men or LGBT community - but I do think a certain level of responsibility comes with having some sort of platform. Particularly because I'm very aware that, as disabled people, this is a group who don't often get invited to talk.</div>
+<div></div>
+<div>
+
+<em>JR:do you worry that the disabled bloggers and disabled readers you mention are somewhat self-selecting? In the wider disability space there are many disabilies that are either difficult to consider from a first-person perspective (i.e cognitive disability) or harder to discuss openly (disabilities related to sexual function)  - Is it harder to develop good sources in this area?  </em>
+
+It's funny, I think female writers are often encouraged to do that first-person thing - this sort of 'tell all' personal pieces - as if we can't just write about economics or male violence. But with disability, I'd actually really like to see more of that. I am always really happy when I read something on, for example, disability and sex or something intimate and awkward disabled people aren't really meant to talk about. <span style="color: #000000;">That isn't about voyeurism or even awareness for non-disabled readers - I don't think that's our purpose in life - but to push past those 'no go' barriers in what you see in the media for disabled people. As you say, that stuff is quite hard to discuss </span><span style="color: #000000;">- and it can get to a point where the lack of voices in certain areas make disability seem far more homogenous than it is, I think -<b> </b></span><span style="color: #000000;">but it is really valuable. For me, </span>personal experience probably helps motivate what I write but I try to just work on what I'm interested in, not necessarily what I've lived through. What matters ultimately, I think, is if you're passionate about what you're covering because, as they say, if you don't care, no one else will.
+
+</div>
+<div></div>
+<div></div>
+<div><em>JR: You’ve just become *Dr* Ryan,  congratulations!   One of the things that’s a common theme on this site is having academics present their work in a more journalistic, but still context-driven, fashion in an effort to beat <a title="author profile" href="https://plus.google.com/111136225362929878171" target="_blank" rel="author noopener">Hossenfelder’s famous graph</a>. Do you think that ‘quality’ journalist is becoming more synonymous by the writers that have a research or 'expert' background - (I’m thinking of the Guardian’s own Ben Goldarce as the most famous example)?</em></div>
+<div></div>
+<div>FR: Thank you! I mean, obviously I should claim that Drs make the best columnists but clearly, that is a lie. It's never going to be the case that you need to have spent a decade in higher education to be able to offer substantive work in journalism. But I like that that some people are spending time developing academic expertise and that you can come into it from a different route than a general journalism degree. And on a wider level I think the bridge between academia and mainstream journalism is a really valuable one. Part of that is simply being able to use research to back up what we're seeing or highlight what we're not seeing. So for me, research from my own university - Nottingham - about people with learning disabilities being victims of forced marriage was, I think, one of the most important things I've covered for The Guardian, and something that without that research might not have come to light.</div>
+</div>
+</div>
+&nbsp;
+
+<em>JR: are there any particular examples where you were slightly surprised to see disability come up as a factor?  (My own favourite <a href="http://joereddington.com/4647/2015/01/09/friday-requiem-disability-breaks-your-argument./" target="_blank" rel="noopener">was in gun control</a>) </em>
+
+I think most weeks, a story comes up when disability's flagged up as ridiculously relevant or a cultural prejudice around disability distorts the reporting. Abortion stands out, for me. I'm hugely pro-choice and I've written a few times about how abortion stories often use disability as a bizarre 'add on' - presented as either a strange justification by pro-choicers or hijacked in a really disingenuous, grubby way by anti-choicers. I think also when disability isn't mentioned in reporting is as telling as when it is. I obviously like to train my brain to yell "FEMINISM" during most disability stories - and that's the same vice versa. But mainstream discussions of domestic violence, for example, rarely mention disability. When I did a feature for G2 on disabled women who were victims of domestic violence I was genuinely surprised that this seemed new to readers. We're twice as likely to be victims of abuse than non-disabled women but read most coverage of DV, and disability is completely ignored.
+
+<em> </em>
